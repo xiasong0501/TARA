@@ -6,4 +6,4 @@ Project page for **Across Viewpoints and Time: Trajectory-Generalizable Physical
 
 Song Xia, Meiwen Ding, Chenqi Kong, Wenhan Yang, and Xudong Jiang.
 
-Code and dataset will be released soon.
+Code and dataset will be released soon (before 05/01/2027).
